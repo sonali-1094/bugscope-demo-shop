@@ -1,3 +1,3 @@
 function login(password) {
-  return typeof password === "string" && password.length > 0;
+  return typeof password === "string" && password.trim().length > 0;
 }
