@@ -1,3 +1,3 @@
 function search(query, items) {
-  return items.filter(item => item.includes(query));
+  return items.filter(item => String(item).includes(String(query)));
 }
